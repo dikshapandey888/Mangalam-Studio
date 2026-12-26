@@ -1,0 +1,28 @@
+// Maps photo keys to files in the images folder
+const IMG={
+ "O0": "images/O0.jpg",
+ "O1": "images/O1.jpg",
+ "O2": "images/O2.jpg",
+ "O3": "images/O3.jpg",
+ "O4": "images/O4.jpg",
+ "O5": "images/O5.jpg",
+ "O6": "images/O6.jpg",
+ "O7": "images/O7.jpg",
+ "O8": "images/O8.jpg",
+ "O9": "images/O9.jpg",
+ "O10": "images/O10.jpg",
+ "O11": "images/O11.jpg",
+ "O12": "images/O12.jpg",
+ "O13": "images/O13.jpg",
+ "O14": "images/O14.jpg",
+ "O15": "images/O15.jpg",
+ "O16": "images/O16.jpg",
+ "O17": "images/O17.jpg",
+ "O18": "images/O18.jpg",
+ "O19": "images/O19.jpg",
+ "O20": "images/O20.jpg",
+ "O21": "images/O21.jpg",
+ "hero": "images/hero.jpg",
+ "about": "images/about.jpg",
+ "sig": "images/sig.jpg"
+};
